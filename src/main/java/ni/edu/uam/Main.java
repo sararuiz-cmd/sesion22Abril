@@ -17,7 +17,7 @@ public class Main {
 
         System.out.println("Factura");
         System.out.println(productos.getProductos());
-        System.out.println("Total a pagar"+productos.getMonto());
+        System.out.println("Total a pagar: "+productos.getMonto());
 
     }
 }
