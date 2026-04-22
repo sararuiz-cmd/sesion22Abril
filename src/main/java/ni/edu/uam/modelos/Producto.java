@@ -40,11 +40,10 @@ public class Producto {
 
     @Override
     public String toString() {
-        final StringBuilder sb = new StringBuilder("Producto{");
-        sb.append("nombre='").append(nombre).append('\'');
-        sb.append(", cantidad=").append(cantidad);
-        sb.append(", precio=").append(precio);
-        sb.append('}');
+        final StringBuilder sb = new StringBuilder("Producto\n");
+        sb.append("Nombre: ").append(nombre).append("\n");
+        sb.append("Cantidad: ").append(cantidad).append("\n");
+        sb.append("Precio: ").append(precio);
         return sb.toString();
     }
 }
